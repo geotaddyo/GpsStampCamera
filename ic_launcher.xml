@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Simple vector icon: camera body with a location pin -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp" android:height="48dp"
+    android:viewportWidth="48" android:viewportHeight="48">
+    <path android:fillColor="#1E5A8C" android:pathData="M4,4h40v40h-40z" />
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M10,16h6l3,-4h10l3,4h6v20h-28z" />
+    <path android:fillColor="#1E5A8C"
+        android:pathData="M24,18a6,6 0,1 1,0 12a6,6 0,1 1,0 -12z" />
+    <path android:fillColor="#F2A900"
+        android:pathData="M24,20c-2,0 -3.5,1.5 -3.5,3.4c0,2.6 3.5,5.6 3.5,5.6s3.5,-3 3.5,-5.6c0,-1.9 -1.5,-3.4 -3.5,-3.4z" />
+</vector>
